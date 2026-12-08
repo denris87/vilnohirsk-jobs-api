@@ -1,4 +1,151 @@
 jobs:
+- title: підсобний робітник
+  vacancy_number: '04602611240013'
+  employer: БЕЛЕЙ МАРАТ АЗМУТДИНОВИЧ
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 9000 грн
+  phone: '+380684916873'
+  description: збір вторинної сировини з накопичувальних контейнерів. Сортування вторинної сировинм, сортування пластикових та склянних пляшок по кольорах, прибирання території
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: двірник
+  vacancy_number: '04602611110008'
+  employer: КДНЗ № 8
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 8700 грн
+  phone: '+380684916873'
+  description: підтримання чистоти, порядку та належного санітарного стану на закріпленій території дитячого садочка
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: професійний розвиток
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: контролер скляного виробництва
+  vacancy_number: '04602610280037'
+  employer: ТОВАРИСТВО З ОБМЕЖЕНОЮ ВIДПОВIДАЛЬНIСТЮ "ФК ПЛЮС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 13184 грн
+  phone: '+380684916873'
+  description: контроль якості готової продукції
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: контролер скляного виробництва
+  vacancy_number: '04602610280032'
+  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 14100 грн
+  phone: '+380684916873'
+  description: контроль якості готової продукції
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Допустимі
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: водій навантажувача
+  vacancy_number: '04602610280025'
+  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 10464 грн
+  phone: '+380684916873'
+  description: перевезення, розвантаження та завантаження вантажів
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Допустимі
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: машиніст пакувальної машини
+  vacancy_number: '04602610280023'
+  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 13250 грн
+  phone: '+380684916873'
+  description: пакування палетів з готовою продукцією
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 07.12.26
+  source: ДЦЗ
+- title: керівник музичний
+  vacancy_number: '04602604170009'
+  employer: КЗДО №4
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 9285 грн
+  phone: '+380684916873'
+  description: Здійснює музичну освіту й естетичне виховання дітей згідно з програмою дошкільної освіти, навчає дітей танцювати та співати й веде з ними індивідуальну роботу з основних видів музичної діяльності, проводить музичні заняття, концерти, розваги, бере участь в організації інших свят та розваг, у проведенні ранкової гімнастики, логоритмики, веде встановлену документацію.
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Молодший спеціаліст
+    experience: з досвідом роботи
+  social_benefits: професійний розвиток
+  date_posted: 07.12.26
+  source: ДЦЗ
 - title: державний реєстратор прав на нерухоме майно
   vacancy_number: '04602611230004'
   employer: ВІЛЬНОГІРСЬКИЙ МІСЬКВИКОНКОМ
@@ -189,28 +336,6 @@ jobs:
   requirements:
     education: Бакалавр; Фаховий молодший бакалавр; Молодший бакалавр
     experience: з досвідом роботи
-  social_benefits: професійний розвиток
-  date_posted: 01.12.26
-  source: ДЦЗ
-- title: водій автотранспортних засобів
-  vacancy_number: '04602610220009'
-  employer: ДСГП
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 8700 грн
-  phone: '+380684916873'
-  description: керує легковими автомобілями всих типів і марок, забезпечує професійне водіння автомобіля, передбачає будь-яку дорожню обстановку, здійснює заправку автомобіля паливом, перевіряє технічний стан автомобіля перед виїздом на лінію, усуває дрібні експлуатаційні несправності, що виникають під час роботи, забезпечує своєчасну подачу автомобіля
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: з досвідом роботи
-    professional_competencies: повинен знати правила дорожнього руху, призначення, будову, принцип дії і роботу агрегатів, механізмів і приладів автотранспортних засобів, правила перевезення пасажирів, та надання першої мидичної допомоги, вміти перевіряти технічний стан автомобіля
   social_benefits: професійний розвиток
   date_posted: 01.12.26
   source: ДЦЗ
@@ -664,151 +789,4 @@ jobs:
     experience: без досвіду роботи
   social_benefits: професійний розвиток
   date_posted: 25.11.26
-  source: ДЦЗ
-- title: підсобний робітник
-  vacancy_number: '04602611240013'
-  employer: БЕЛЕЙ МАРАТ АЗМУТДИНОВИЧ
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 9000 грн
-  phone: '+380684916873'
-  description: збір вторинної сировини з накопичувальних контейнерів. Сортування вторинної сировинм, сортування пластикових та склянних пляшок по кольорах, прибирання території
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: двірник
-  vacancy_number: '04602611110008'
-  employer: КДНЗ № 8
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 8700 грн
-  phone: '+380684916873'
-  description: підтримання чистоти, порядку та належного санітарного стану на закріпленій території дитячого садочка
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: професійний розвиток
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: контролер скляного виробництва
-  vacancy_number: '04602610280037'
-  employer: ТОВАРИСТВО З ОБМЕЖЕНОЮ ВIДПОВIДАЛЬНIСТЮ "ФК ПЛЮС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 13184 грн
-  phone: '+380684916873'
-  description: контроль якості готової продукції
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: контролер скляного виробництва
-  vacancy_number: '04602610280032'
-  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 14100 грн
-  phone: '+380684916873'
-  description: контроль якості готової продукції
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Допустимі
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: водій навантажувача
-  vacancy_number: '04602610280025'
-  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 10464 грн
-  phone: '+380684916873'
-  description: перевезення, розвантаження та завантаження вантажів
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Допустимі
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: машиніст пакувальної машини
-  vacancy_number: '04602610280023'
-  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 13250 грн
-  phone: '+380684916873'
-  description: пакування палетів з готовою продукцією
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 24.11.26
-  source: ДЦЗ
-- title: керівник музичний
-  vacancy_number: '04602604170009'
-  employer: КЗДО №4
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 9285 грн
-  phone: '+380684916873'
-  description: Здійснює музичну освіту й естетичне виховання дітей згідно з програмою дошкільної освіти, навчає дітей танцювати та співати й веде з ними індивідуальну роботу з основних видів музичної діяльності, проводить музичні заняття, концерти, розваги, бере участь в організації інших свят та розваг, у проведенні ранкової гімнастики, логоритмики, веде встановлену документацію.
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Молодший спеціаліст
-    experience: з досвідом роботи
-  social_benefits: професійний розвиток
-  date_posted: 24.11.26
   source: ДЦЗ
