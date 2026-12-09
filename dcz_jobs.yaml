@@ -1,4 +1,46 @@
 jobs:
+- title: слюсар-інструментальник
+  vacancy_number: '04602610290036'
+  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 14700 грн
+  phone: '+380684916873'
+  description: займається перепідготовкою та ремонтом склоформуючого інструменту
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 08.12.26
+  source: ДЦЗ
+- title: асистент вихователя закладу дошкільної освіти
+  vacancy_number: '04602610220025'
+  employer: КДНЗ № 8
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 10000 грн
+  phone: '+380684916873'
+  description: педагогічний працівник, який допомагає вихователю в роботі з дітьми, забезпечуючи індивідуальний підхід та підтримку в спеціальній групі закладу дошкільної овїсвіти
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Молодший бакалавр
+    experience: без досвіду роботи
+  social_benefits: професійний розвиток
+  date_posted: 08.12.26
+  source: ДЦЗ
 - title: підсобний робітник
   vacancy_number: '04602611240013'
   employer: БЕЛЕЙ МАРАТ АЗМУТДИНОВИЧ
@@ -747,46 +789,4 @@ jobs:
     professional_competencies: з досвідом роботи в житлово-комунальному господарстві
   social_benefits: професійний розвиток
   date_posted: 26.11.26
-  source: ДЦЗ
-- title: слюсар-інструментальник
-  vacancy_number: '04602610290036'
-  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 14700 грн
-  phone: '+380684916873'
-  description: займається перепідготовкою та ремонтом склоформуючого інструменту
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 25.11.26
-  source: ДЦЗ
-- title: асистент вихователя закладу дошкільної освіти
-  vacancy_number: '04602610220025'
-  employer: КДНЗ № 8
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 10000 грн
-  phone: '+380684916873'
-  description: педагогічний працівник, який допомагає вихователю в роботі з дітьми, забезпечуючи індивідуальний підхід та підтримку в спеціальній групі закладу дошкільної овїсвіти
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Молодший бакалавр
-    experience: без досвіду роботи
-  social_benefits: професійний розвиток
-  date_posted: 25.11.26
   source: ДЦЗ
