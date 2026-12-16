@@ -1,4 +1,46 @@
 jobs:
+- title: електрогазозварник
+  vacancy_number: '04602612150014'
+  employer: ТОВ "ПП "ГІДРОСПЕЦСЕРВІС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 20000 грн
+  phone: '+380684916873'
+  description: Виконання ручного дугового, плазмового та газового зварювання деталей, вузлів і конструкцій. Здійснення кисневого і плазмового різання металів різної складності. Обслуговування зварювального обладнання, підготовка газових балонів та апаратури до роботи
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: з досвідом роботи
+  social_benefits: професійний розвиток
+  date_posted: 15.12.26
+  source: ДЦЗ
+- title: слюсар-електрик з ремонту електроустаткування
+  vacancy_number: '04602612150013'
+  employer: ТОВ "ПП "ГІДРОСПЕЦСЕРВІС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 18000 грн
+  phone: '+380684916873'
+  description: Володіння базовими навиками по ремонту електрообланання
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: з досвідом роботи
+  social_benefits: професійний розвиток
+  date_posted: 15.12.26
+  source: ДЦЗ
 - title: бухгалтер
   vacancy_number: '04602612010006'
   employer: КЗ СМО "ШКОЛА МИСТЕЦТВ ІМ.ПЕТРА ШИЯНА"
