@@ -1,4 +1,46 @@
 jobs:
+- title: бухгалтер
+  vacancy_number: '04602612010006'
+  employer: КЗ СМО "ШКОЛА МИСТЕЦТВ ІМ.ПЕТРА ШИЯНА"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: невизначено
+  salary: 9004 грн
+  phone: '+380684916873'
+  description: ведення в обіг матеріальних цінностей і звітньої документації іх руху
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Інше (304), строковий трудовий договір
+  working_conditions: Оптимальні
+  requirements:
+    education: Бакалавр; Фаховий молодший бакалавр; Молодший бакалавр
+    experience: з досвідом роботи
+  social_benefits: професійний розвиток
+  date_posted: 25.12.26
+  source: ДЦЗ
+- title: психолог
+  vacancy_number: '04602610070008'
+  employer: КНП "ЦНСП" ВМР ДО
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна
+  salary: 15788 грн
+  phone: '+380684916873'
+  description: Проведення соціально-профілактичної роботи, проведення оцінювання потреб сім'ї з ознаками складних життєвих обставин
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Постійний (301)
+  working_conditions: Допустимі
+  requirements:
+    education: Бакалавр
+    experience: без досвіду роботи
+  social_benefits: професійний розвиток
+  date_posted: 25.12.26
+  source: ДЦЗ
 - title: маляр
   vacancy_number: '04602612110001'
   employer: КП "УК "ЖИЛКОМСЕРВІС"
@@ -85,28 +127,6 @@ jobs:
     experience: без досвіду роботи
   social_benefits: професійний розвиток
   date_posted: 24.12.26
-  source: ДЦЗ
-- title: тракторист
-  vacancy_number: '04602611160005'
-  employer: КОМУНАЛЬНЕ ПІДПРИЄМСТВО "УПРАВЛЯЮЧА КОМПАНІЯ "ЖИЛКОМСЕРВІС" ВІЛЬНОГІРСЬКОЇ МІСЬКОЇ РАДИ ДНІПРОПЕТРОВ
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 15000 грн
-  phone: '+380684916873'
-  description: збір та вивіз побутового сміття від мешканців міста
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: з досвідом роботи
-    professional_competencies: з досвідом роботи у житлово-комкнальному господарстві, мати посвідчення тракториста-машиніста з категорією А
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 23.12.26
   source: ДЦЗ
 - title: машиніст екскаватора одноковшового
   vacancy_number: '04602611160004'
@@ -686,46 +706,4 @@ jobs:
     experience: з досвідом роботи
   social_benefits: професійний розвиток
   date_posted: 15.12.26
-  source: ДЦЗ
-- title: бухгалтер
-  vacancy_number: '04602612010006'
-  employer: КЗ СМО "ШКОЛА МИСТЕЦТВ ІМ.ПЕТРА ШИЯНА"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: невизначено
-  salary: 9004 грн
-  phone: '+380684916873'
-  description: ведення в обіг матеріальних цінностей і звітньої документації іх руху
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Інше (304), строковий трудовий договір
-  working_conditions: Оптимальні
-  requirements:
-    education: Бакалавр; Фаховий молодший бакалавр; Молодший бакалавр
-    experience: з досвідом роботи
-  social_benefits: професійний розвиток
-  date_posted: 14.12.26
-  source: ДЦЗ
-- title: психолог
-  vacancy_number: '04602610070008'
-  employer: КНП "ЦНСП" ВМР ДО
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 15788 грн
-  phone: '+380684916873'
-  description: Проведення соціально-профілактичної роботи, проведення оцінювання потреб сім'ї з ознаками складних життєвих обставин
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Допустимі
-  requirements:
-    education: Бакалавр
-    experience: без досвіду роботи
-  social_benefits: професійний розвиток
-  date_posted: 14.12.26
   source: ДЦЗ
