@@ -1,4 +1,25 @@
 jobs:
+- title: слюсар-інструментальник
+  vacancy_number: '04602610290036'
+  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: повна, позмінна
+  salary: 14700 грн
+  phone: '+380684916873'
+  description: займається перепідготовкою та ремонтом склоформуючого інструменту
+  work_schedule: Робота змінами
+  work_nature: Постійний (301)
+  working_conditions: Оптимальні
+  requirements:
+    education: Кваліфікований робітник
+    experience: без досвіду роботи
+  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
+  date_posted: 01.01.27
+  source: ДЦЗ
 - title: оператор поштового зв'язку
   vacancy_number: '04602612180016'
   employer: АТ "УКРПОШТА"
@@ -18,6 +39,27 @@ jobs:
     education: Кваліфікований робітник
     experience: без досвіду роботи
     professional_competencies: впевнений користувч ПК; досвід роботи з клієнтами; коммунікабельність та клієнтоорієнтованість
+  social_benefits: професійний розвиток
+  date_posted: 31.12.26
+  source: ДЦЗ
+- title: бухгалтер
+  vacancy_number: '04602612010006'
+  employer: КЗ СМО "ШКОЛА МИСТЕЦТВ ІМ.ПЕТРА ШИЯНА"
+  location:
+    settlement: Вільногірськ
+    region: Дніпропетровська область
+    district: Кам'янський район
+    community: Вільногірська міська ТГ
+  employment_type: невизначено
+  salary: 9550 грн
+  phone: '+380684916873'
+  description: ведення в обіг матеріальних цінностей і звітньої документації іх руху
+  work_schedule: 5-денний робочий тиждень
+  work_nature: Інше (304), строковий трудовий договір
+  working_conditions: Оптимальні
+  requirements:
+    education: Бакалавр; Фаховий молодший бакалавр; Молодший бакалавр
+    experience: з досвідом роботи
   social_benefits: професійний розвиток
   date_posted: 31.12.26
   source: ДЦЗ
@@ -688,46 +730,4 @@ jobs:
     professional_competencies: наявність сертифіката лікаря-спеціаліста та посвідчення про присвоєння (підтвердження) кваліфікаційної категорії з цієї спеціальності; вільне володіння державною мовою та застосування її під час виконання службових обов'язків
   social_benefits: професійний розвиток
   date_posted: 22.12.26
-  source: ДЦЗ
-- title: слюсар-інструментальник
-  vacancy_number: '04602610290036'
-  employer: ТОВ "СКЛЯННИЙ АЛЬЯНС"
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна, позмінна
-  salary: 14700 грн
-  phone: '+380684916873'
-  description: займається перепідготовкою та ремонтом склоформуючого інструменту
-  work_schedule: Робота змінами
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Кваліфікований робітник
-    experience: без досвіду роботи
-  social_benefits: забезпечення спеціальним одягом/взуттям та засобами індивідуального захисту
-  date_posted: 21.12.26
-  source: ДЦЗ
-- title: асистент вихователя закладу дошкільної освіти
-  vacancy_number: '04602610220025'
-  employer: КДНЗ № 8
-  location:
-    settlement: Вільногірськ
-    region: Дніпропетровська область
-    district: Кам'янський район
-    community: Вільногірська міська ТГ
-  employment_type: повна
-  salary: 10000 грн
-  phone: '+380684916873'
-  description: педагогічний працівник, який допомагає вихователю в роботі з дітьми, забезпечуючи індивідуальний підхід та підтримку в спеціальній групі закладу дошкільної овїсвіти
-  work_schedule: 5-денний робочий тиждень
-  work_nature: Постійний (301)
-  working_conditions: Оптимальні
-  requirements:
-    education: Молодший бакалавр
-    experience: без досвіду роботи
-  social_benefits: професійний розвиток
-  date_posted: 21.12.26
   source: ДЦЗ
